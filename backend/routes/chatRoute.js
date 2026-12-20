@@ -338,7 +338,7 @@ Rules:
           chatWithGroq(messages, {
             temperature: 0.1,
             max_completion_tokens: 900,
-            model: 'llama-3.3-70b-versatile',
+            model: 'openai/gpt-oss-120b',
           }),
           15000,
           'groq'

@@ -12,7 +12,7 @@ export const chatWithGroq = async (
   {
     temperature = 0.1,       // lower = more deterministic
     maxTokens = 900,
-    model = 'llama-3.3-70b-versatile',
+    model = 'openai/gpt-oss-120b',
     timeoutMs = 25000,
   } = {}
 ) => {
